@@ -32,7 +32,7 @@ There are **7 types** of actions that must be represented as `String` *(it will 
 * `console` - run command as the console. *`@m` will be replaced with the nickname of the player.*
 * `startQuests` - add all quests from the list as a quest in progress to the player.
 * `addQuests` - add all quests from the list as completed to the player.
-* `removeQuests` - remove all quests from the list as completed from the player.
+* `removeQuests` - remove all quests from the list as completed or a quest in progress from the player.
 * `addDialogs` - add all dialogs from the list as read to the player.
 * `removeDialogs` - remove all dialogs from the list as read from the player.
 
