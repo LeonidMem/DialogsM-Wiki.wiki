@@ -87,7 +87,7 @@ Must be represented as `String`. This value will be converted to Minecraft sound
 	"actions": {
 		"command": "say *nothing*",
 		"console": "give @m diamond 1",
-		"startQuest": "4"
+		"startQuests": "4"
 	},
 	"answers": [
 		{
