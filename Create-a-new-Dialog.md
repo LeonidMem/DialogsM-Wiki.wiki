@@ -1,6 +1,6 @@
 To create a new dialog just use the command `/dialog create {name}` - it will create a new [template](#template) *(you can use `/` at the name in any quantity, so it will be placed to the specified folder and will create it if this folder doesn't exist)*.
 
-# Properties of 
+# Properties of Dialog File
 
 ## Text [Necessary property]
 Must be represented as `String`. This value will be shown to a player when dialog will be opened. 
