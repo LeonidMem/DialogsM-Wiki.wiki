@@ -37,15 +37,15 @@ There are **7 types** of actions that must be represented as `String` *(it will 
 * `removeDialogs` - remove all dialogs from the list as read from the player.
 
 ## Answers
-Answers are objects with two objects `display` and `actions`
+Answers are objects with two properties: `display` and `actions`.
 
 ### Display
-Each field must be represented as `String`.
+Each property must be represented as `String`.
 * `text` - text that will be shown as the answer
 * `color` - Minecraft colors' names *(f.e. green, red)* or it may be Hex color *(f.e. #FF0000)*
 
 ### Actions
-Each field must be represented as `String` *(it will be converted to list automatically)* or `List of Strings`.
+Each property must be represented as `String` *(it will be converted to list automatically)* or `List of Strings`.
 * `command` - run command as a player who opened the dialog. *`@m` will be replaced with the nickname of the player.*
 * `console` - run command as the console. *`@m` will be replaced with the nickname of the player.*
 * `openDialog` - open dialog to the player. If dialog can't be opened because of conditions, the answer won't be shown.
