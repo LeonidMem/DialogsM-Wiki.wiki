@@ -77,7 +77,7 @@ Must be represented as `String`. This value will be converted to Minecraft sound
 		"ifTags": [
 			"Tag1"
 		],
-		"ifNotTags": [
+		"ifNoTags": [
 			"Tag2"
 		],
 		"ifScoreboard": [
