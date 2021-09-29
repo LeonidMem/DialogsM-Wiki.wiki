@@ -13,3 +13,5 @@
   * [Sound](https://github.com/LeonidMem/DialogsM-Wiki/wiki/Create-a-new-Dialog#sound)
 * [Create a new Quest](https://github.com/LeonidMem/DialogsM-Wiki/wiki/Create-a-new-Quest)
 * [API usage](https://github.com/LeonidMem/DialogsM-Wiki/wiki/API-usage)
+  * [Events](https://github.com/LeonidMem/DialogsM-Wiki/wiki/API-usage#events)
+  * [DialogsAPI class methods](https://github.com/LeonidMem/DialogsM-Wiki/wiki/API-usage#dialogsapi-class-methods)
