@@ -45,7 +45,7 @@ Each property must be represented as `String`.
 * `color` - Minecraft colors' names *(f.e. green, red)* or it may be Hex color *(f.e. #FF0000)*
 
 ### Actions
-Each property must be represented as `String` *(it will be converted to list automatically)* or `List of Strings`.
+Each property must be represented as `String` *(it will be converted to list automatically)* or `List of Strings` *(except the last one, it can be represented only by `String`)*.
 * `command` - run command as a player who opened the dialog. *`@m` will be replaced with the nickname of the player.*
 * `console` - run command as the console. *`@m` will be replaced with the nickname of the player.*
 * `openDialog` - open dialog to the player. If dialog can't be opened because of conditions, the answer won't be shown.
