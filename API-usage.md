@@ -1,5 +1,5 @@
 # Events
-There are `10` events in `DialogsM`:
+There are `13` events in `DialogsM`:
 
 ### •‎ `DialogsConfigReloadEvent` - calls when `DialogsM`'s config was reloaded.
 
