@@ -37,7 +37,7 @@ There are **7 types** of actions that must be represented as `String` *(it will 
 * `removeDialogs` - remove all dialogs from the list as read from the player.
 
 ## Answers
-Answers are objects with two properties: `display` and `actions`.
+Must be represented as `List of Answers`. An answer is an object with two properties: `display` and `actions`.
 
 ### Display
 Each property must be represented as `String`.
