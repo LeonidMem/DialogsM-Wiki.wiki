@@ -41,8 +41,8 @@ Must be represented as `List of Answers`. An answer is an object with two proper
 
 ### Display
 Each property must be represented as `String`.
-* `text` - text that will be shown as the answer
-* `color` - Minecraft colors' names *(f.e. green, red)* or it may be Hex color *(f.e. #FF0000)*
+* `text` - text that will be shown as the answer.
+* `color` - Minecraft colors' names *(f.e. green, red)* or it may be Hex color *(f.e. #FF0000)*.
 
 ### Actions
 Each property must be represented as `String` *(it will be converted to list automatically)* or `List of Strings` *(except the last one, it can be represented only by `String`)*.
