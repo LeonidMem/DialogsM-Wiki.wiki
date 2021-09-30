@@ -6,7 +6,7 @@ To create a new dialog just use the command `/dialog create {name}` - it will cr
 Must be represented as `String`. This value will be shown to a player when dialog will be opened. 
 
 ## Conditions
-There are **8 types** of conditions that must be represented as `String` *(it will be converted to the list automatically)* or `List of Strings`.
+There are **8 types** of conditions that must be represented as `String` *(it converts to the list automatically)* or `List of Strings`.
 
 * `beforeDialogs` - if the player has any dialog from this list as read, *dialog won't be opened to him*.
 * `afterDialogs` - if the player doesn't have at least one dialog from this list this as read, *dialog won't be opened to him*.
@@ -26,7 +26,7 @@ There are **8 types** of conditions that must be represented as `String` *(it wi
 * `!=` Not equal
 
 ## Actions
-There are **7 types** of actions that must be represented as `String` *(it will be converted to the list automatically)* or `List of Strings`.
+There are **7 types** of actions that must be represented as `String` *(it converts to the list automatically)* or `List of Strings`.
 
 * `command` - run command as a player who opened the dialog. *`@m` will be replaced with the nickname of the player.*
 * `console` - run command as the console. *`@m` will be replaced with the nickname of the player.*
@@ -45,13 +45,13 @@ Each property must be represented as `String`.
 * `color` - Minecraft colors' names *(f.e. green, red)* or it may be Hex color *(f.e. #FF0000)*.
 
 ### Actions
-Each property must be represented as `String` *(it will be converted to the list automatically)* or `List of Strings` *(except the last one, it can be represented only by `String`)*.
+Each property must be represented as `String` *(it converts to the list automatically)* or `List of Strings` *(except the last one, it can be represented only by `String`)*.
 * `command` - run command as a player who opened the dialog. *`@m` will be replaced with the nickname of the player.*
 * `console` - run command as the console. *`@m` will be replaced with the nickname of the player.*
 * `openDialog` - open dialog to the player. If dialog can't be opened because of conditions, the answer won't be shown.
 
 ## Sound
-Must be represented as `String`. This value will be converted to the Minecraft sound and will be played to a player when dialog will be opened.
+Must be represented as `String`. This value converts to the Minecraft sound and will be played to a player when dialog will be opened.
 
 
 # Template:
