@@ -51,7 +51,7 @@ Each property must be represented as `String` *(it converts to the list automati
 * `openDialog` - open dialog to the player. If dialog can't be opened because of conditions, the answer won't be shown.
 
 ## Sound
-Must be represented as `String`. This value converts to the Minecraft sound and will be played to a player when dialog will be opened.
+Must be represented as `String`. This value converts to the Minecraft sound and will be played to a player when the dialog will be opened.
 
 
 # Template:
