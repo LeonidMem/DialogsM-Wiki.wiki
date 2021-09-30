@@ -72,9 +72,9 @@ Must be represented as `String`. This value will be converted to the Minecraft s
 				"nbt": "{CustomTag:2b}"
 			}
 		],
-		"startQuest": "10",
-		"addQuest": ["11", "12"],
-		"removeQuest": "13",
+		"startQuests": "10",
+		"addQuests": ["11", "12"],
+		"removeQuests": "13",
 		"addDialogs": ["10"],
 		"removeDialogs": ["11", "12", "13"],
 		"exp": 5
