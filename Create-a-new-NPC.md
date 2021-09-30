@@ -3,13 +3,13 @@ To create a new NPC just use the command `/npc create {name}` and click on the e
 # Properties of NPC File
 
 ## UUID [Necessary property]
-Must be represented as `String`. This value will be converted to the UUID and it will try to find attached entity.
+Must be represented as `String`. This value converts to the UUID and it will try to find attached entity.
 
 ## Name [Necessary property]
 Must be represented as `String`. This value will be shown to a player as the name of the NPC when dialog will be opened. 
 
 ## Dialogs
-Must be represented as `String` *(it will be converted to the list automatically)* or `List of Strings`. When NPC will be clicked, it will open the first dialog with suitable conditions from the list if possible.
+Must be represented as `String` *(it converts to the list automatically)* or `List of Strings`. When NPC will be clicked, it will open the first dialog with suitable conditions from the list if possible.
 
 ## Signs
 Must be represented as `List of Signs`. A sign is an object with three properties: `text`, `color`, and `conditions`. It will show the first sign above NPC's with suitable conditions from the list if possible.
@@ -21,7 +21,7 @@ Must be represented as `String`. This value will be displayed above the NPC.
 Must be represented as `String` and represent Minecraft colors' names *(f.e. green, red)* or Hex color *(f.e. #FF0000)*. This value will define the color of the text above NPC.
 
 ### Conditions
-There are **8 types** of conditions that must be represented as `String` *(it will be converted to the list automatically)* or `List of Strings`.
+There are **8 types** of conditions that must be represented as `String` *(it converts to the list automatically)* or `List of Strings`.
 
 * `beforeDialogs` - if the player has any dialog from this list as read, *dialog won't be opened to him*.
 * `afterDialogs` - if the player doesn't have at least one dialog from this list this as read, *dialog won't be opened to him*.
