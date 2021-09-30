@@ -1,4 +1,4 @@
-To create a new NPC just use the command `/npc create {name}` and click to the entity you want to make the NPC - it will create a new [template](#template) *(you can use `/` at the name in any quantity, so it will be placed to the specified folder and will create it if this folder doesn't exist)*.
+To create a new NPC just use the command `/npc create {name}` and click on the entity you want to make the NPC - it will create a new [template](#template) *(you can use `/` at the name in any quantity, so it will be placed to the specified folder and will create it if this folder doesn't exist)*.
 
 # Properties of NPC File
 
