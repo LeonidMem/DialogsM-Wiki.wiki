@@ -63,7 +63,7 @@
 
 # DialogsAPI class methods
 
-## Get player's progress
+## Get player's data
 ### All methods below return `true` the if player has a dialog or a quest in needed stage, `false` if not or value of `outIfExceptionOccurred` if something went wrong.
 * `isDialogRead(Player player, String dialogName, boolean outIfExceptionOccurred)`
 * `isQuestInProgress(Player player, String dialogName, boolean outIfExceptionOccurred)`
@@ -88,7 +88,7 @@
 ### The method below returns `true` if entity is a registered NPC.
 * `isEntityNPC(UUID uuid)`
 
-## Load something from the map
+## Load from the map
 * `loadDialogFromMap(String fileName, Map<String, Object> map)`
 * `loadQuestFromMap(String fileName, Map<String, Object> map)`
 * `loadNPCFromMap(String fileName, Map<String, Object> map)`
