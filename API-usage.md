@@ -61,19 +61,39 @@
 
 * `DialogsConfigReloadEvent` - calls when `DialogsM`'s config was reloaded.
 
-
-
 # DialogsAPI class methods
-* `addDialog(OfflinePlayer player, String dialogName)` - returns `true` if the dialog was added and `false` if not.
-* `removeDialog(OfflinePlayer player, String dialogName)` - returns `true` if the dialog was removed and `false` if not.
-* `startQuest(OfflinePlayer player, String dialogName)` - returns `true` if the quest was added as a quest in progress and `false` if not.
-* `addQuest(OfflinePlayer player, String dialogName)` - returns `true` if the quest was added as completed and `false` if not.
-* `removeQuest(OfflinePlayer player, String dialogName)` - returns `true` if the quest was removed as completed or as a quest in progress and `false` if not.
-* `isDialogRead(Player player, String dialogName, boolean outIfExceptionOccurred)` - returns `true` the if player has given dialog as read or `false` if not or value of `outIfExceptionOccured` if something went wrong. 
-* `isQuestInProgress(Player player, String dialogName, boolean outIfExceptionOccurred)` - returns `true` if the player has given quest as a quest in progress or `false` if not or value of `outIfExceptionOccured` if something went wrong. 
-* `isQuestCompleted(Player player, String dialogName, boolean outIfExceptionOccurred)` - returns `true` if the player has given quest as completed or `false` if not or value of `outIfExceptionOccured` if something went wrong.
-* `getReadDialogsNames(Player player, List<String> outIfExceptionOccurred` - returns list of the dialogs, which the player has as read.
-* `getReadDialogsNames(Player player, List<String> outIfExceptionOccurred` - returns list of the dialogs, which the player has as read.
-* `loadDialogFromMap(String fileName, Map<String, Object> map)` - loads a dialog from the map.
-* `loadQuestFromMap(String fileName, Map<String, Object> map)` - loads a quest from the map.
-* `loadNPCFromMap(String fileName, Map<String, Object> map)` - loads a NPC from the map.
+
+## Get player's progress
+### All methods below return `true` the if player has a dialog or a quest in needed stage, `false` if not or value of `outIfExceptionOccurred` if something went wrong.
+* `isDialogRead(Player player, String dialogName, boolean outIfExceptionOccurred)`
+* `isQuestInProgress(Player player, String dialogName, boolean outIfExceptionOccurred)`
+* `isQuestCompleted(Player player, String dialogName, boolean outIfExceptionOccurred)`
+### All methods below return list of names which player has in needed stage or value of `outIfExceptionOccurred` if something went wrong.
+* `getReadDialogsNames(Player player, List<String> outIfExceptionOccurred)`
+* `getQuestsInProgressNames(Player player, List<String> outIfExceptionOccurred)`
+* `getCompletedQuestsNames(Player player, List<String> outIfExceptionOccurred)`
+
+## Change player's data
+### All methods below return `true` if something changed after method call or `false` if not.
+* `addDialog(OfflinePlayer player, String dialogName)`
+* `removeDialog(OfflinePlayer player, String dialogName)`
+* `startQuest(OfflinePlayer player, String dialogName)`
+* `addQuest(OfflinePlayer player, String dialogName)`
+* `removeQuest(OfflinePlayer player, String dialogName)`
+
+## Check
+### All methods below return `true` if player fits in needed conditions or `false` if not.
+* `canQuestBeCompleted(Player player, String questName)`
+* `canDialogBeRead(Player player, String questName)`
+### The method below returns `true` if entity is a registered NPC.
+* `isEntityNPC(UUID uuid)`
+
+## Load something from the map
+* `loadDialogFromMap(String fileName, Map<String, Object> map)`
+* `loadQuestFromMap(String fileName, Map<String, Object> map)`
+* `loadNPCFromMap(String fileName, Map<String, Object> map)`
+
+## Register decorators
+### You can use decorators to create your own conditions for the quests and dialogs. Just implement needed interface: `DialogDecorator` or `QuestDecorator` *(overriden methods must return `true` if all conditions fit or `false` if not)* and register it using methods below.
+* `registerDecorator(DialogDecorator dialogDecorator)`
+* `registerDecorator(QuestDecorator questDecorator)`
