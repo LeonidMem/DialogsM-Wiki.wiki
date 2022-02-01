@@ -6,5 +6,6 @@
 * [DialogsYaml](https://github.com/LeonidMem/DialogsYaml) - this addon allows you to configure dialogs, quests, and NPCs using `YAML` instead of `JSON`.
 * [QuestsNotifier](https://github.com/LeonidMem/QuestsNotifier) - if this addon is installed, any player will be notified if he completed a quest.
 * [DialogsAddonsManager](https://github.com/LeonidMem/DialogsAddonsManager) - using this addon you can disable and enable any other addon.
+• [DialogsConditions](https://github.com/LeonidMem/DialogsConditions) - this addon shows how to create your own conditions using API.
 
 ### It is recommended to install addons not in folder `/plugins`, but in `/plugins/DialogsM/addons`.
